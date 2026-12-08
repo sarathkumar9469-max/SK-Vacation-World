@@ -110,7 +110,7 @@ nav a:hover{
 
 .content{
     min-height: 600px;
-    background-image: url("img/sunset.jpeg");
+    background-image: url("sunset.jpeg");
     background-size:cover;
     background-position:top;
     background-repeat:no-repeat;
