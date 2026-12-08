@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S•K Vacation World</title>
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+     <!-- <link href="https://fonts.googleapis.com/css2?family=Betania+Patmos&family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+      -->
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+
+
+    <header>
+<div class="logo-container">
+        <div class="logo">
+             <span>SK</span>
+        </div>
+         <div class="line"></div>
+
+    <div class="arrows">»</div>
+
+    <div class="text">Vacation World :)</div>
+</div>
+
+    </header>
+
+   
+    <nav>
+        <a href="#">Home</a>
+        <a href="pack.html">Packages</a>
+        <a href="contact.html">Contact</a>
+        <a href="sign.html" class="signin-nav"> Sign In</a>
+    </nav>
+    <section class="banner">
+        <img src="img/skkkk.png" alt="places">
+    </section>
+    <br><br>
+    
+    <section class="content">
+     
+        <h2>Welcome to S•K Vacation World</h2>
+
+        <!-- <h3>
+            Discover breathtaking destinations with affordable tour packages.
+            We make every journey memorable with comfort, safety, and the best travel experience.
+        </h3> -->
+        <div class="destination-menu">
+
+    <button onclick="showIndia()">INDIA</button>
+
+    <button onclick="showInternational()">INTERNATIONAL</button>
+
+</div>
+
+<div id="destination-list" class="destination-list">
+    
+    <p>Choose a destination category</p>
+
+</div>
+
+
+        <input type="text" placeholder="Enter Your Name">
+
+        <br><br>
+
+        <a href="booking.html" class="btn">Book Now</a>
+        <br><br>
+    </section>
+    <br><br>
+        <h3>Popular Destinations</h3>
+       
+         <script>
+    function toggleHeart(icon){
+        icon.classList.toggle("fa-regular");
+        icon.classList.toggle("fa-solid");
+        icon.classList.toggle("liked");
+    }
+    </script>
+    
+        <div class="places">
+
+            <div class="card">
+             <i class="fa-regular fa-heart heart" onclick="toggleHeart(this)"></i>    
+                <img src="img/ooty.png"alt="">
+                <h4>Ooty</h4>
+                <p>Queen of Hills</p>
+                <a href="pack.html" class="explore-btn">Explore</a>
+            </div>
+
+            <div class="card">
+                <i class="fa-regular fa-heart heart" onclick="toggleHeart(this)"></i>    
+                <img src="img/kodaikanal.png" alt="">
+                <h4>Kodaikanal</h4>
+                <p>Princess of Hills</p>
+                <a href="pack.html" class="explore-btn">Explore</a>
+            </div>
+
+            <div class="card">
+                <i class="fa-regular fa-heart heart" onclick="toggleHeart(this)"></i>    
+                <img src="img/goa.png" alt="">
+                <h4>Goa</h4>
+                <p>Beach Paradise</p>
+                <a href="pack.html" class="explore-btn">Explore</a>
+            </div>
+
+            <div class="card">
+                <i class="fa-regular fa-heart heart" onclick="toggleHeart(this)"></i>    
+                <img src="img/kerala.png" alt="">
+                <h4>Kerala</h4>
+                <p>God's Own Country</p>
+                <a href="pack.html" class="explore-btn">Explore</a>
+            </div>
+
+        </div>
+
+   
+    <!-- Why Choose Us -->
+    <section class="features">
+
+        <h2>Why Choose Us?</h2>
+
+        <div class="feature-box">
+
+            <div class="feature">
+                <h3>Affordable Price</h3>
+                <p>Best packages at budget-friendly prices.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Safe Travel</h3>
+                <p>Comfortable and secure journeys.</p>
+            </div>
+
+            <div class="feature">
+                <h3>24/7 Support</h3>
+                <p>Our team is always ready to help you.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>&copy; 2026 S•K Vacation World | All Rights Reserved.</p>
+
+    </footer>
+<script>
+
+function showIndia(){
+
+    document.getElementById("destination-list").innerHTML = `
+
+        <h3>Indian Destinations</h3>
+
+        
+        
+        <button>Kerala</button>
+        <button>Karnataka</button>
+        <button>Goa</button>
+        <button>Rajasthan</button>
+        <button>Himachal Pradesh</button>
+        <button>Uttarakhand</button>
+        <button>Andhra Pradesh</button>
+
+    `;
+}
+
+function showInternational(){
+
+    document.getElementById("destination-list").innerHTML = `
+
+        <h3>International Destinations</h3>
+
+        <button>Dubai</button>
+        <button>Singapore</button>
+        <button>Malaysia</button>
+        <button>Thailand</button>
+        <button>France</button>
+        <button>Switzerland</button>
+        <button>United Kingdom</button>
+        <button>USA</button>
+
+    `;
+}
+
+</script>
+</body>
+</html>

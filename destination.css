@@ -1,0 +1,139 @@
+
+.destination-hero {
+    min-height: 300px;
+    padding: 45px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.destination-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.58);
+}
+
+.destination-hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+.destination-hero h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.destination-hero p {
+    max-width: 750px;
+    line-height: 1.8;
+}
+
+.destination-container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.destination-info,
+.booking-box,
+.day-plan {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+}
+
+.destination-info h2,
+.booking-box h2 {
+    color: #0F172A;
+    margin-bottom: 12px;
+}
+
+.trip-length {
+    color: #2563EB;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.day-plan details {
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+    margin: 12px 0;
+    overflow: hidden;
+}
+
+.day-plan summary {
+    padding: 15px;
+    background: #f1f5f9;
+    color: #0F172A;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.day-plan summary:hover {
+    background: #dbeafe;
+}
+
+.day-content {
+    padding: 18px;
+    line-height: 1.9;
+}
+
+.day-content ul {
+    padding-left: 22px;
+}
+
+.booking-box label {
+    display: block;
+    margin: 16px 0 7px;
+    font-weight: 600;
+}
+
+.booking-box select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+    background: white;
+}
+
+.booking-box .btn {
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.booking-summary {
+    display: none;
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 8px;
+    background: #eff6ff;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .destination-hero h2 {
+        font-size: 28px;
+    }
+
+    .destination-container {
+        width: 94%;
+    }
+
+    .destination-info,
+    .booking-box,
+    .day-plan {
+        padding: 16px;
+    }
+}

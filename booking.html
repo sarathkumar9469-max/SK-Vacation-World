@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Trip | S•K Vacation World</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo-container">
+            <div class="logo"><span>SK</span></div>
+            <div class="line"></div>
+            <div class="arrows">»</div>
+            <div class="text">Vacation World :)</div>
+        </div>
+
+        <a href="index.html" class="home-btn">
+            <i class="fa-solid fa-house"></i> Home
+        </a>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="banner-content">
+            <img src="img/booki.jpeg.png" alt="Book your trip">
+        </div>
+    </section>
+
+    <!-- Package + Hotel Price Calculator -->
+    <section class="price-calculator">
+
+        <div class="calculator-heading">
+            <h2>
+                <i class="fa-solid fa-calculator"></i>
+                Trip Cost Calculator
+            </h2>
+            <p>Calculate your estimated package and hotel cost.</p>
+        </div>
+
+        <div class="calculator-grid">
+
+            <div class="form-group">
+                <label for="calcDestination">Destination</label>
+                <select id="calcDestination">
+                    <option value="Ooty">Ooty</option>
+                    <option value="Kodaikanal">Kodaikanal</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Kerala">Kerala</option>
+                    <option value="Italy">Italy</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="USA">USA</option>
+                    <option value="Maldives">Maldives</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="calcPackage">Package Type</label>
+                <select id="calcPackage">
+                    <option value="3000">Standard</option>
+                    <option value="5000">Deluxe</option>
+                    <option value="8000">Luxury</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="calcHotel">Hotel Type</label>
+                <select id="calcHotel">
+                    <option value="1500">Budget Hotel</option>
+                    <option value="3000">3-Star Hotel</option>
+                    <option value="7000">5-Star Hotel</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="calcTravelers">Number of Travelers</label>
+                <input type="number" id="calcTravelers"
+                       min="1" max="50" value="2">
+            </div>
+
+            <div class="form-group">
+                <label for="calcRooms">Number of Rooms</label>
+                <input type="number" id="calcRooms"
+                       min="1" max="25" value="1">
+            </div>
+
+            <div class="form-group">
+                <label for="calcNights">Hotel Nights</label>
+                <input type="number" id="calcNights"
+                       min="1" max="30" value="2">
+            </div>
+
+        </div>
+
+        <button type="button" id="calculatePrice" class="book-btn">
+            Calculate Total Price
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <div id="priceResult" class="price-result"
+             hidden aria-live="polite"></div>
+
+        <p class="calculator-note">
+            <i class="fa-solid fa-circle-info"></i>
+            These are sample prices for demonstration only.
+        </p>
+
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+
+        <div class="booking-heading">
+            <h2>
+                <i class="fa-solid fa-plane-departure"></i>
+                Trip Booking
+            </h2>
+            <p>Fill in your details to plan your next adventure.</p>
+        </div>
+
+        <form id="bookingForm">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                           placeholder="10-digit mobile number"
+                           pattern="[6-9][0-9]{9}"
+                           maxlength="10" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Destination Category</label>
+                    <select id="category" required>
+                        <option value="">Choose Category</option>
+                        <option value="India">India</option>
+                        <option value="International">International</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="destination">Destination</label>
+                    <select id="destination" required>
+                        <option value="">Select Category First</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Travel Date</label>
+                    <input type="date" id="date" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="travelers">Number of Travelers</label>
+                    <input type="number" id="travelers"
+                           min="1" max="50"
+                           placeholder="Enter travelers count" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="package">Package Type</label>
+                    <select id="package" required>
+                        <option value="">Choose Package</option>
+                        <option value="Standard">Standard Package</option>
+                        <option value="Deluxe">Deluxe Package</option>
+                        <option value="Luxury">Luxury Package</option>
+                        <option value="Family">Family Package</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="food">Food Preference</label>
+                    <select id="food" required>
+                        <option value="">Select Food</option>
+                        <option value="Vegetarian">Veg</option>
+                        <option value="Non-Vegetarian">Non-Veg</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="transport">Transport Preference</label>
+                    <select id="transport" required>
+                        <option value="">Select Transport</option>
+                        <option value="Company cab required">Company Cab</option>
+                        <option value="Own transport">Own Transport</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="requests">Special Requests</label>
+                <textarea id="requests"
+                          placeholder="Any special requirements? (Optional)"
+                          rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="book-btn">
+                Confirm Booking
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <p class="note">
+                <i class="fa-solid fa-circle-info"></i>
+                Submit your details to view the booking confirmation.
+            </p>
+
+        </form>
+
+        <div id="confirmation" class="confirmation" hidden></div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 S•K Vacation World | All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript: Load once -->
+    <script src="pdf.js"></script>
+
+</body>
+</html>

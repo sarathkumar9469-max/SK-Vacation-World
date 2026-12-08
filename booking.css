@@ -1,0 +1,395 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Header */
+header {
+    background: #0f172a;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #2563eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.line {
+    width: 2px;
+    height: 35px;
+    background: white;
+}
+
+.arrows {
+    color: #60a5fa;
+    font-size: 28px;
+}
+
+.text {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.home-btn {
+    text-decoration: none;
+    color: white;
+    background: #2563eb;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Banner */
+.banner {
+    min-height: 250px;
+    background: linear-gradient(
+        120deg,
+        rgba(15, 23, 42, 0.95),
+        rgba(37, 99, 235, 0.85)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px 20px;
+    color: white;
+}
+
+.banner-content {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.banner-content img {
+    display: block;
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Shared form styles */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    background: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Booking section */
+.booking-section {
+    max-width: 850px;
+    width: 90%;
+    margin: 45px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.10);
+}
+
+.booking-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.booking-heading h2 {
+    color: #1d4ed8;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.booking-heading p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Package + Hotel Price Calculator */
+.price-calculator {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.10);
+}
+
+.calculator-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.calculator-heading h2 {
+    color: #0f172a;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.calculator-heading h2 i {
+    color: #2563eb;
+    margin-right: 8px;
+}
+
+.calculator-heading p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.calculator-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.price-calculator .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 0;
+}
+
+.price-calculator label {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.price-calculator input,
+.price-calculator select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+.price-calculator input:focus,
+.price-calculator select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Buttons */
+.book-btn {
+    width: 100%;
+    border: none;
+    padding: 15px;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.book-btn i {
+    margin-left: 8px;
+}
+
+.price-calculator .book-btn {
+    display: block;
+    width: 100%;
+}
+
+.note {
+    color: #64748b;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 18px;
+    line-height: 1.6;
+}
+
+.calculator-note {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Calculator result */
+.price-result {
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 12px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #0f172a;
+    overflow-wrap: anywhere;
+}
+
+.price-result h3 {
+    margin-bottom: 15px;
+    color: #1d4ed8;
+}
+
+.price-result p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.price-result .total-price {
+    display: block;
+    margin-top: 15px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d4ed8;
+}
+
+/* Booking confirmation */
+.confirmation {
+    margin-top: 30px;
+    padding: 22px;
+    border-radius: 9px;
+    border: 1px solid #86efac;
+    background: #f0fdf4;
+    overflow-wrap: anywhere;
+}
+
+.confirmation h3 {
+    color: #166534;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.confirmation p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background: #0f172a;
+    color: white;
+    padding: 22px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    .text {
+        font-size: 15px;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+    }
+
+    .banner {
+        padding: 20px 12px;
+    }
+
+    .booking-section {
+        padding: 22px 18px;
+        margin: 25px auto;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .booking-heading h2 {
+        font-size: 23px;
+    }
+
+    .price-calculator {
+        width: 94%;
+        padding: 20px;
+    }
+
+    .calculator-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator-heading h2 {
+        font-size: 23px;
+    }
+
+    .price-result .total-price {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,248 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Packages | S•K Vacation World</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="index.css">
+
+</head>
+
+<body class="packages-page">
+
+<header>
+
+<h1>S•K Vacation World</h1>
+
+<p>Choose Your Dream Destination</p>
+
+</header>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="pack.html">Packages</a>
+<a href="contact.html">Contact</a>
+<a href="sign.html" class="signin-nav">Sign In</a>
+
+</nav>
+
+<section class="content">
+
+    <h2>Popular Destinations</h2>
+
+    <p>Explore our favourite destinations and choose your next adventure!</p>
+
+    <!-- Indian Destinations -->
+
+    <div class="places">
+
+        <!-- OOTY -->
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart" onclick="toggleLike(this)"></i>
+
+            <img src="img/ooty.png" alt="Ooty">
+
+            <h4>Ooty</h4>
+
+            <p>Queen of Hills</p>
+
+            <a href="ooty.html" class="explore-btn">
+                Explore Packages
+            </a>
+
+        </div>
+
+        <!-- KODAIKANAL -->
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart" onclick="toggleLike(this)"></i>
+
+            <img src="img/kodaikanal.png" alt="Kodaikanal">
+
+            <h4>Kodaikanal</h4>
+
+            <p>Princess of Hills</p>
+
+            <a href="kodaikanal.html" class="explore-btn">
+                Explore Packages
+            </a>
+
+        </div>
+
+        <!-- GOA -->
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart" onclick="toggleLike(this)"></i>
+
+            <img src="img/goa.png" alt="Goa">
+
+            <h4>Goa</h4>
+
+            <p>Beach Paradise</p>
+
+            <a href="goa.html" class="explore-btn">
+                Explore Packages
+            </a>
+
+        </div>
+
+        <!-- KERALA -->
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart" onclick="toggleLike(this)"></i>
+
+            <img src="img/kerala.png" alt="Kerala">
+
+            <h4>Kerala</h4>
+
+            <p>God's Own Country</p>
+
+            <a href="kerala.html" class="explore-btn">
+                Explore Packages
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- International Packages -->
+
+    <div id="international-packages" class="package-section">
+
+        <h2>Our Tour Packages</h2>
+
+        <p>
+            Select your favourite international destination and enjoy
+            an unforgettable vacation with S•K Vacation World.
+        </p>
+
+        <div class="places">
+
+            <!-- ITALY -->
+            <div class="card">
+
+                <i class="fa-regular fa-heart heart" onclick="toggleLike(this)"></i>
+
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800"
+                     alt="Italy">
+
+                <h4>ITALY</h4>
+
+                <p>5 Days / 4 Nights</p>
+
+                <p><b>₹2,59,999</b> Per Person</p>
+
+                <a href="italy.html" class="btn">View Package</a>
+
+            </div>
+
+
+            <!-- USA -->
+            <div class="card">
+
+                <i class="fa-regular fa-heart heart" onclick="toggleLike(this)"></i>
+
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+                     alt="USA">
+
+                <h4>USA</h4>
+
+                <p>5 Days / 4 Nights</p>
+
+                <p><b>₹1,59,999</b> Per Person</p>
+
+                <a href="usa.html" class="btn">View Package</a>
+
+            </div>
+
+
+            <!-- MALDIVES -->
+            <div class="card">
+
+                <i class="fa-regular fa-heart heart" onclick="toggleLike(this)"></i>
+
+                <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800"
+                     alt="Maldives">
+
+                <h4>MALDIVES</h4>
+
+                <p>4 Days / 3 Nights</p>
+
+                <p><b>₹35,999</b> Per Person</p>
+
+                <a href="maldives.html" class="btn">View Package</a>
+
+            </div>
+
+
+            <!-- UK -->
+            <div class="card">
+
+                <i class="fa-regular fa-heart heart" onclick="toggleLike(this)"></i>
+
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"
+                     alt="UK">
+
+                <h4>UK</h4>
+
+                <p>5 Days / 4 Nights</p>
+
+                <p><b>₹1,86,999</b> Per Person</p>
+
+                <a href="uk.html" class="btn">View Package</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+<p>&copy; 2026 S•K Vacation World | All Rights Reserved.</p>
+
+</footer>
+
+
+<script>
+
+function toggleLike(icon) {
+
+    if (icon.classList.contains("fa-regular")) {
+
+        icon.classList.remove("fa-regular");
+        icon.classList.add("fa-solid");
+
+        icon.style.background = "#e11d48";
+        icon.style.color = "white";
+
+    } else {
+
+        icon.classList.remove("fa-solid");
+        icon.classList.add("fa-regular");
+
+        icon.style.background = "white";
+        icon.style.color = "#e11d48";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+```
