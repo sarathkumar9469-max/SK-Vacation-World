@@ -2,7 +2,7 @@
 const destinations = {
     ooty: {
         name: "Ooty",
-        image: "img/ooty.png",
+        image: "ooty.png",
         history: "Ooty, also known as Udhagamandalam, is a famous hill station in the Nilgiri Hills. It developed as a popular summer retreat during British rule.",
         days: 3,
         nights: 2,
@@ -27,7 +27,7 @@ const destinations = {
 
     kodaikanal: {
         name: "Kodaikanal",
-        image: "img/kodaikanal.png",
+        image: "kodaikanal.png",
         history: "Kodaikanal is a hill station in Tamil Nadu known for its cool climate and forested hills. It grew as a hill retreat during the nineteenth century.",
         days: 3,
         nights: 2,
@@ -52,7 +52,7 @@ const destinations = {
 
     goa: {
         name: "Goa",
-        image: "img/goa.png",
+        image: "goa.png",
         history: "Goa has a long maritime and cultural history and was under Portuguese rule for several centuries. Its beaches, architecture and cuisine make it a popular holiday destination.",
         days: 3,
         nights: 2,
@@ -77,7 +77,7 @@ const destinations = {
 
     kerala: {
         name: "Kerala",
-        image: "img/kerala.png",
+        image: "kerala.png",
         history: "Kerala has a rich history shaped by spice trading and maritime connections. Its backwaters, hill stations and cultural traditions attract visitors from around the world.",
         days: 3,
         nights: 2,
